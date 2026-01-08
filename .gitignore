@@ -1,0 +1,12 @@
+# ignoring all csv files
+*.csv
+
+# except important_data.csv
+!Georeferenzierte_BevDaten_2021.csv
+!Neu_Filterung_Gewichtung_Min20Data_Deutschland.csv
+!Bewertungsergebnisse_Winters.csv
+!Bewertungsergebnisse_Drost.csv
+!Bewertungsergebnisse_Krenn.csv
+
+# ignoring .tif files
+*.tif
